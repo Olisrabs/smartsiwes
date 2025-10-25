@@ -1,0 +1,147 @@
+@import url(clash-display.css);
+
+:root {
+    --c-dark: #000000;
+    --c-brand: #007500;
+    --c-brand-light: #02d402;
+    --c-body: #111111;
+    --font-base: "ClashDisplay", sans-serif;
+    --box-shadow: 0px 15px 25px rgba(0,0,0,0.08);
+    --transition: all 0.5s ease;
+}
+
+/* General Body */
+body {
+    font-family: var(--font-base);
+    line-height: 1.7;
+    color: var(--c-body);
+    background: linear-gradient(135deg, #007500, #00b300);
+}
+
+/* Login Page Specific */
+body.login-page {
+    background: #f8f9fa; /* soft white-gray */
+}
+
+/* Login Option Card */
+.login-card {
+    background: #ffffff;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 30px rgba(0,0,0,0.1);
+    max-width: 450px;
+    margin: 100px auto;
+    text-align: center;
+}
+.login-card h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--c-brand);
+}
+.login-card p {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-weight: 600;
+}
+
+/* Links */
+a {
+    color: var(--c-brand);
+    transition: var(--transition);
+    text-decoration: none;
+}
+a:hover {
+    color: var(--c-brand-light);
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Sections */
+.section-padding {
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: var(--box-shadow);
+}
+.navbar-brand {
+    font-size: 1.4rem;
+    color: var(--c-brand);
+    font-weight: bold;
+}
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: var(--c-dark);
+}
+.navbar-nav .nav-link.active {
+    color: var(--c-brand-light);
+}
+
+/* Buttons */
+.btn {
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    border-radius: 8px;
+    padding: 12px 30px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-brand {
+    background: linear-gradient(45deg, #007500, #02d402);
+    border: none;
+    color: white;
+}
+.btn-brand:hover {
+    background: linear-gradient(45deg, #02b302, #007500);
+    transform: scale(1.05);
+}
+
+.btn-outline-dark {
+    border: 2px solid #007500;
+    color: #007500;
+    background: transparent;
+}
+.btn-outline-dark:hover {
+    background: #007500;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Hero Section */
+#Hero {
+    background: linear-gradient(#000000a8, #00000069), url(../images/l.png);
+    background-position: center;
+    background-size: cover;
+}
+#Hero h1, #Hero h5 {
+    color: white;
+}
+
+/* Section Title */
+.section-title {
+    margin-bottom: 40px;
+}
+.section-title .line {
+    width: 60px;
+    height: 4px;
+    background-color: var(--c-brand);
+    margin: 16px auto 24px auto;
+}
+/* Footer */
+footer {
+    background: #004d00;
+    color: #ffffff;
+    font-size: 0.9rem;
+}
